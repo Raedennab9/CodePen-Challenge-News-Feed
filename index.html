@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Front-End Daily — CPC News Feed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#feed">Skip to articles</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div class="masthead__brand">
+        <p class="masthead__eyebrow">Vol. III · Week 3 · CodePen Challenge</p>
+        <h1 class="masthead__title">The Front-End Daily</h1>
+        <p class="masthead__tagline">
+          Dispatches from the people shaping the modern web — typography,
+          layouts, performance, and the occasional hot take.
+        </p>
+      </div>
+      <dl class="masthead__meta">
+        <div>
+          <dt>Edition</dt>
+          <dd><time datetime="2026-05-19">Tuesday, May 19, 2026</time></dd>
+        </div>
+        <div>
+          <dt>Stories</dt>
+          <dd>12 fresh reads</dd>
+        </div>
+        <div>
+          <dt>Read time</dt>
+          <dd>~38 min</dd>
+        </div>
+      </dl>
+    </div>
+
+    <nav class="filters" aria-label="Feed filters">
+      <button class="filter is-active" data-filter="all" type="button">All</button>
+      <button class="filter" data-filter="css" type="button">CSS</button>
+      <button class="filter" data-filter="js" type="button">JavaScript</button>
+      <button class="filter" data-filter="a11y" type="button">A11y</button>
+      <button class="filter" data-filter="design" type="button">Design</button>
+      <button class="filter" data-filter="tooling" type="button">Tooling</button>
+      <div class="filters__spacer" aria-hidden="true"></div>
+      <button class="filter filter--sort" data-sort="newest" type="button">
+        <span class="filter__icon" aria-hidden="true">↑↓</span>
+        <span class="filter__label">Newest first</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="feed" class="feed">
+    <article class="article article--lead" data-tag="css" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://css-tricks.com" rel="noopener">CSS-Tricks</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-18T08:30:00Z">Yesterday</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Container Queries Are Quietly Rewriting How We Build Components</a>
+      </h2>
+      <p class="article__lede">
+        Two years after landing in every evergreen browser, container queries
+        have moved past curiosity and into the boring middle of our toolkit —
+        and that's exactly when a feature becomes powerful. Here's how teams are
+        retiring breakpoints for good.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">CSS</span>
+        <span class="article__read">9 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button" aria-label="Save for later">☆ Save</button>
+          <button class="action" data-action="read" type="button" aria-label="Mark as read">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button" aria-label="Dismiss">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="js" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://overreacted.io" rel="noopener">Overreacted</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-17T14:00:00Z">2 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">The Quiet Death of useEffect (And What Comes Next)</a>
+      </h2>
+      <p class="article__lede">
+        Effects were always a lifeboat, not a destination. With server
+        components, suspense, and the new use() hook reshaping data flow, it's
+        time to look at where they still belong.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">JavaScript</span>
+        <span class="article__read">6 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="a11y" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://www.smashingmagazine.com" rel="noopener">Smashing Magazine</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-17T09:15:00Z">2 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Inert, Dialog, and the Modal Dialog That Finally Just Works</a>
+      </h2>
+      <p class="article__lede">
+        Between <code>&lt;dialog&gt;</code>, the inert attribute, and popover,
+        accessible modals stopped being a 200-line problem. A practical
+        walkthrough you can paste into production today.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">A11y</span>
+        <span class="article__read">4 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="design" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://piccalil.li" rel="noopener">Piccalilli</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-16T11:00:00Z">3 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Designing With the Grain of the Browser</a>
+      </h2>
+      <p class="article__lede">
+        Andy Bell argues that the prettiest sites are the ones that stop
+        fighting the platform. Flow, intrinsic sizing, and what "CSS-first"
+        actually means in 2026.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">Design</span>
+        <span class="article__read">5 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="tooling" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://web.dev" rel="noopener">web.dev</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-15T16:45:00Z">4 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Speculation Rules: Prefetching Without Guessing</a>
+      </h2>
+      <p class="article__lede">
+        The Speculation Rules API turns prefetch into a declarative contract
+        with the browser. We measured the difference across three real sites,
+        and the numbers are hard to ignore.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">Tooling</span>
+        <span class="article__read">7 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="css" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://ishadeed.com" rel="noopener">Ahmad Shadeed</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-14T10:00:00Z">5 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Subgrid Is the Layout Primitive We Should Have Had All Along</a>
+      </h2>
+      <p class="article__lede">
+        Alignment across cards, forms, and sidebars used to require
+        coordination between every component. Subgrid makes that coordination
+        the browser's job — finally.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">CSS</span>
+        <span class="article__read">8 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="js" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://2ality.com" rel="noopener">2ality</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-13T07:20:00Z">6 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Temporal Lands: A Field Guide to JavaScript's New Dates</a>
+      </h2>
+      <p class="article__lede">
+        After a decade of <code>Date</code> jokes, Temporal is here. Axel
+        Rauschmayer walks through the parts you'll actually reach for —
+        durations, zoned date-times, and the surprisingly elegant calendars.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">JavaScript</span>
+        <span class="article__read">11 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="design" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://www.joshwcomeau.com" rel="noopener">Josh W. Comeau</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-12T12:00:00Z">7 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">A Friendly Introduction to View Transitions</a>
+      </h2>
+      <p class="article__lede">
+        Cross-document view transitions can give a multi-page app the feel of a
+        polished SPA — without the JavaScript budget. Here's a working mental
+        model with diagrams.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">Design</span>
+        <span class="article__read">10 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="a11y" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://adrianroselli.com" rel="noopener">Adrian Roselli</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-11T18:00:00Z">8 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Tooltips Are Still Hard (Yes, In 2026)</a>
+      </h2>
+      <p class="article__lede">
+        Anchor positioning solved the geometry, but the semantics, focus, and
+        timing are still trip-wires. A taxonomy of tooltip antipatterns and
+        what to do instead.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">A11y</span>
+        <span class="article__read">3 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="tooling" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://kettanaito.com" rel="noopener">Artem Zakharchenko</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-10T09:30:00Z">9 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Why Your Test Suite Is Slow (And It Isn't Vitest's Fault)</a>
+      </h2>
+      <p class="article__lede">
+        Most "slow tests" complaints turn out to be slow setup. A profiler, a
+        flamegraph, and a few weird tricks for shaving real seconds off your CI
+        bill.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">Tooling</span>
+        <span class="article__read">6 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="css" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://www.miriamsuzanne.com" rel="noopener">Miriam Suzanne</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-09T15:00:00Z">10 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Cascade Layers Aren't Just for Frameworks Anymore</a>
+      </h2>
+      <p class="article__lede">
+        I used to recommend layers only for design systems with strict override
+        rules. After a year of using them in side projects, I've changed my
+        mind — they belong almost everywhere.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">CSS</span>
+        <span class="article__read">5 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+
+    <article class="article" data-tag="js" data-read="0">
+      <p class="article__source">
+        <a class="feed-source" href="https://kentcdodds.com" rel="noopener">Kent C. Dodds</a>
+        <span class="article__dot" aria-hidden="true">·</span>
+        <span class="pub-date"><time datetime="2026-05-08T11:45:00Z">11 days ago</time></span>
+      </p>
+      <h2 class="article__title">
+        <a href="#">Stop Reaching for State Libraries First</a>
+      </h2>
+      <p class="article__lede">
+        The platform has quietly absorbed most of what we used Redux for. URL
+        state, form state, and a tiny event emitter will carry you further
+        than you think.
+      </p>
+      <footer class="article__footer">
+        <span class="article__tag">JavaScript</span>
+        <span class="article__read">7 min read</span>
+        <div class="article__actions">
+          <button class="action" data-action="save" type="button">☆ Save</button>
+          <button class="action" data-action="read" type="button">✓ Mark read</button>
+          <button class="action action--danger" data-action="dismiss" type="button">✕</button>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="colophon">
+    <p>
+      Built for the <a href="https://codepen.io/challenges" rel="noopener">CodePen Challenge: News Feed</a>.
+      Tagged <code>#cpc-news-feed</code> · <code>#codepenchallenge</code>.
+    </p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
